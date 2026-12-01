@@ -18,6 +18,10 @@
   `store/listing.md` is the store text for both, so it names no browser (Edge developer policy
   1.1.2). Registering, paying and submitting are the owner's steps. The Chrome Web Store is on
   hold: its $5 fee is not to be spent unless the owner publishes more add-ons (13 Nov 2026).
+- The repo is public at `AlonRR/mal-score-hider` on GitHub (T28, 13 Nov 2026). Standing
+  exception to "never push to a public remote" (A29, 1 Dec 2026): after each push of `main` to
+  Gitea, this repo's sessions push `main` to the `github` remote too, by fast-forward only, in a
+  command of its own. Never force, never another branch or a tag, and the secret gate stays on.
 - Screenshots for a listing are taken signed out (`tools/store-shots.mjs`), never from the owner's
   browser, so no account name gets into one.
 - Prior art without a licence (the Greasy Fork script "Hide Entry Score") may be read for ideas, never copied.
